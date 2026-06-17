@@ -1,0 +1,62 @@
+{
+ "_contract": "accounts.v1 — engaged accounts. tier computed through icp.json. Source: DemandSense rate accounts, two windows (Jan-Mar 2026, Apr-May 2026), stacked. Pipeline: DemandSense CRM-synced deals (Jun 2026). Coverage = company-level ad exposure, not click attribution. net_new feeds the Results ghost-runway funnel {named_total, reached, remaining}.",
+ "net_new": { "named_total": 0, "reached": 0, "remaining": 0 },
+ "summary": {
+  "reached": 0,
+  "engaged_clicked": 0,
+  "core_icp_engaged": 0,
+  "crm_matched": 0
+ },
+ "accounts": [
+  {
+   "name": "DEMO Core Account",
+   "tier": "Core ICP",
+   "industry": "Financial Services",
+   "size": "1001-5000",
+   "hq": "Dublin",
+   "impressions": 300,
+   "clicks": 2,
+   "domain": "example.com",
+   "signals": [
+    "exposure-stage signal"
+   ]
+  }
+ ],
+ "influencer_reach": [
+  {
+   "name": "DEMO Advisory Firm",
+   "industry": "Management Consulting",
+   "impressions": 1200,
+   "clicks": 15
+  }
+ ],
+ "pipeline": [
+  {
+   "company": "DEMO Pipeline Co",
+   "stage": "Warm",
+   "covered": true,
+   "industry": "Healthcare",
+   "size": "1001-5000",
+   "hq": "Cork",
+   "impressions": 66,
+   "domain": "example.com",
+   "note": "Deal-stage + coverage note here.",
+   "contacts": [
+    {
+     "name": "Jane Doe",
+     "title": "CISO",
+     "linkedin": "https://www.linkedin.com/"
+    }
+   ]
+  }
+ ],
+ "enriched_contacts": {
+  "example.com": [
+   {
+    "name": "Jane Doe",
+    "title": "CISO",
+    "linkedin": "https://www.linkedin.com/"
+   }
+  ]
+ }
+}

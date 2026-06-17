@@ -1,0 +1,15 @@
+{
+ "_contract": "next90.v1 — the forward plan. plays[] {tag,title,desc}; actions[] use the INSIGHT GRAMMAR {verdict,severity,title,evidence,action,owner} (verdict in SCALE|REFINE|PAUSE|WATCH|BUILD; evidence is a number, not an adjective); projected[] stat tiles {label,value,sub}; keywords[] paid-search expansion.",
+ "lead": "DEMO: the next 90 days, grounded in what the data now proves — not a fresh plan.",
+ "plays": [
+  { "tag": "Play 1", "title": "DEMO play title", "desc": "What we do next and why, in one or two sentences tied to a result." }
+ ],
+ "actions": [
+  { "verdict": "SCALE", "severity": 2, "module": "next90", "title": "DEMO priority action", "evidence": "A metric with its window (e.g. 'US CTR 0.85% vs UK 0.51%, 90d').", "action": "The specific move.", "owner": "Agency" }
+ ],
+ "projected": [
+  { "label": "Projected reached", "value": "—", "sub": "next 90d" },
+  { "label": "Projected engaged", "value": "—", "sub": "next 90d" }
+ ],
+ "keywords": ["demo keyword", "another search phrase"]
+}

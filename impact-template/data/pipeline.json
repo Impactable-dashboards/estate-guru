@@ -1,0 +1,19 @@
+{
+ "_contract": "pipeline.v1 — the convergence section. streams[] {label,sub,value}; attribution[] {tier,value,display,color} (signal -> sourced; EXPOSURE IS NOT ATTRIBUTION — label every tier); buyers[] named accounts to activate {company,industry,size,signal,people[]{name,title,linkedin}}. No fabricated emails — LinkedIn or verified only.",
+ "lead": "DEMO: the two signal streams — ad engagement and self-driven site research — converge into one prioritized worklist.",
+ "streams": [
+  { "label": "Ad-engaged accounts", "sub": "clicked or high-frequency impressions", "value": "—" },
+  { "label": "Site-researching accounts", "sub": "DemandSense Web ID", "value": "—" }
+ ],
+ "attribution": [
+  { "tier": "Multi-signal (ad + site)", "value": 0, "display": "—", "color": "#7BAA3E" },
+  { "tier": "Click-attributed", "value": 0, "display": "—", "color": "#1B9BD1" },
+  { "tier": "Impression-exposed (not attribution)", "value": 0, "display": "—", "color": "#FFB627" }
+ ],
+ "cohort": [
+  { "firm": "DEMO Firm", "industry": "—", "size": "—", "ad_impr": 0, "site_visits": 0, "pages": 0 }
+ ],
+ "buyers": [
+  { "company": "DEMO Firm", "industry": "—", "size": "—", "signal": "ad + site", "people": [ { "name": "—", "title": "—", "linkedin": "" } ] }
+ ]
+}

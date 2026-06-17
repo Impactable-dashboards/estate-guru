@@ -1,0 +1,12 @@
+{
+ "_contract": "sources.v1 — provenance. Labeled, never zero-filled.",
+ "sources": [
+  {
+   "source": "DEMO data source",
+   "feeds": "which module · what",
+   "freshness": "window",
+   "status": "LIVE"
+  }
+ ],
+ "honesty_note": "Labeled, never zero-filled. Show what is deliberately not running."
+}

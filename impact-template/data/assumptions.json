@@ -1,0 +1,7 @@
+{
+ "_contract": "assumptions.v1 — the Logic & Assumptions ledger (renders in the Strategy section). rows[] {belief, signal, pivot, status}; status in Confirmed|Refined|Revised|Watch. The QBR read-back device — graduate each row's status each cycle.",
+ "note": "DEMO: each strategic bet, the signal that confirms or breaks it, and what we change if it breaks.",
+ "rows": [
+  { "belief": "DEMO belief — the assumption the plan rests on.", "signal": "The metric that confirms or breaks it.", "pivot": "What we change if the signal goes the wrong way.", "status": "Watch" }
+ ]
+}

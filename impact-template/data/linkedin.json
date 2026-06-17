@@ -1,0 +1,43 @@
+{
+ "_contract": "linkedin.v1 — channel module. Source: DemandSense campaign/creative exports, window CONFIRMED Apr 1 - May 31 2026 (per Justin). April figures cross-checked against the April Campaign Manager review; May = window minus verified April.",
+ "kpis": [
+  {
+   "label": "Spend",
+   "value": "EUR 0",
+   "sub": "window"
+  }
+ ],
+ "stage_cards": [
+  {
+   "stage": "TOF",
+   "spend": "EUR 0",
+   "note": "reach"
+  }
+ ],
+ "custom_metrics": [
+  {
+   "label": "Penetration",
+   "value": "0%",
+   "sub": "of target audience"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "DEMO Campaign",
+   "stage": "TOF",
+   "spend": 0,
+   "impressions": 0,
+   "clicks": 0,
+   "ctr": 0
+  }
+ ],
+ "audiences": [
+  {
+   "name": "DEMO warm pool",
+   "kind": "warm",
+   "size": 0,
+   "saturation": "medium",
+   "note": "idle warm flagged here"
+  }
+ ]
+}

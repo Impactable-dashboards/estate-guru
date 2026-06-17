@@ -1,0 +1,6 @@
+{
+  "_contract": "google.v1 — identical shape to linkedin.v1 (channel contract): kpis[], custom_metrics[], funnel{}, campaigns[], note. Drop this file in data/ and the Google Ads tab appears. Search-specific extras ride in custom_metrics (impression share, branded vs non-branded split).",
+  "kpis": [ { "label": "Spend (to date)", "value": "$0", "sub": "not yet running", "tone": "amber" } ],
+  "custom_metrics": [], "funnel": {}, "campaigns": [],
+  "note": "Contract example only — do not deploy to a client room until the channel is live."
+}

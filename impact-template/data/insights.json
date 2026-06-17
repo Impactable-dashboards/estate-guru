@@ -1,0 +1,23 @@
+{
+ "_contract": "insights.v1 — THE GRAMMAR. verdict in SCALE|REFINE|PAUSE|WATCH|BUILD; severity 1-3. Banned client-facing words: waste, leak, junk, dead, cut, bleed, kill, off-ICP (use off-profile).",
+ "insights": [
+  {
+   "verdict": "BUILD",
+   "severity": 3,
+   "module": "accounts",
+   "title": "DEMO: open deals with no ad coverage",
+   "evidence": "Replace with a number, not an adjective (e.g. '11 open deals worth EUR 733K have no ad coverage').",
+   "action": "Name the fix and the owner.",
+   "owner": "Agency · Client"
+  },
+  {
+   "verdict": "SCALE",
+   "severity": 2,
+   "module": "linkedin",
+   "title": "DEMO: a thing that is working",
+   "evidence": "Evidence is always a metric with its window.",
+   "action": "What to do with it.",
+   "owner": "Agency"
+  }
+ ]
+}

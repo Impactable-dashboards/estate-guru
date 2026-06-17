@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Intelligence Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="/shell.css">
+</head><body>
+
+<div id="gate"><div class="gate-card">
+  <div class="wordmark" id="gate-brand">Loading…</div>
+  <div class="gate-label mono eyebrow">Intelligence Room · Access</div>
+  <input id="gate-input" class="gate-input" type="password" placeholder="ENTER PASSWORD" autocomplete="off" autofocus>
+  <button class="gate-btn" id="gate-btn">Enter &rarr;</button>
+  <div class="gate-err" id="gate-err">Incorrect password</div>
+</div></div>
+
+<div id="room">
+  <header>
+    <div class="h-left"><span class="wordmark" id="hdr-brand"></span><span class="h-tag" id="hdr-tag"></span></div>
+    <div class="h-right" id="hdr-meta"></div>
+  </header>
+  <nav class="roomnav"><div class="rn-in" id="nav"></div></nav>
+  <div class="wrap" id="main"></div>
+  <footer>
+    <div style="display:flex;align-items:center"><span class="wordmark" id="ft-brand"></span><span class="foot-conf" id="ft-conf"></span></div>
+    <div class="foot-partner" id="ft-partner"></div>
+  </footer>
+</div>
+
+<button class="fab" id="fab">Ask the data</button>
+<div class="overlay" id="overlay"></div>
+<div class="panel" id="panel">
+  <div class="panel-head"><div><h4 id="panel-title">Ask the Data</h4><div class="src" id="panel-src"></div></div><button class="panel-close" id="panel-close">Close</button></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="panel-input"><textarea id="ai-input" rows="1" placeholder="Ask about the data..."></textarea><button id="ai-send">&uarr;</button></div>
+</div>
+
+<script src="/shell.js"></script>
+</body></html>

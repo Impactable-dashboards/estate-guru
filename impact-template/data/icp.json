@@ -1,0 +1,115 @@
+{
+ "_contract": "icp.v1 — THE LENS. Loaded before any diagnostic runs. All buckets/tiers computed through this file.  [TEMPLATE NOTE: this is a worked example. Replace industries/sizes/sweet_spot/personas per client. Write THIS FILE FIRST — every tier and bucket computes through it.]",
+ "definition": {
+  "behavioral": "An organization is on-profile if it operates regulated or critical-infrastructure services in the UK or Ireland with a security operations need VisionX MDR serves: GDPR, NIS2 and DORA obligations, Splunk or legacy SIEM environments, and 24/7 detection and response requirements.",
+  "size_core_min": 1000,
+  "size_core_max": 1000000,
+  "size_note": "Core begins at ~1,000 staff. Large public-sector and critical-infrastructure organizations (10,001+) are core regardless of headcount: validated against the client's own CRM pipeline (HSE, An Post, RTE, county councils). Under 200 staff is below the EUR 150K+ MDR deal motion."
+ },
+ "industries": {
+  "core": [
+   "hospital & health care",
+   "pharmaceuticals",
+   "financial services",
+   "banking",
+   "insurance",
+   "fintech",
+   "government administration",
+   "public sector",
+   "higher education",
+   "automotive"
+  ],
+  "qualified": [
+   "utilities",
+   "telecommunications",
+   "transportation/trucking/railroad",
+   "aviation & aerospace",
+   "food production",
+   "logistics and supply chain",
+   "construction"
+  ],
+  "influencer": [
+   "management consulting",
+   "accounting",
+   "information technology and services"
+  ],
+  "exclude": [
+   "staffing and recruiting",
+   "marketing and advertising",
+   "internet"
+  ],
+  "_note": "Qualified = NIS2-scope essential and important entities (energy, water, transport, food, digital infrastructure). Influencer = advisory firms and MSPs that shape enterprise security purchases; treated as a reach asset, not a buyer bucket. Pending validation with Nick Murray."
+ },
+ "size_bands": [
+  "1-10",
+  "11-50",
+  "51-200",
+  "201-500",
+  "501-1000",
+  "1001-5000",
+  "5001-10000",
+  "10001+"
+ ],
+ "size_bands_enterprise": [
+  "5001-10000",
+  "10001+"
+ ],
+ "sweet_spot": {
+  "industries": [
+   "financial services",
+   "hospital & health care",
+   "government administration"
+  ],
+  "sizes": [
+   "1001-5000",
+   "10001+"
+  ]
+ },
+ "personas": {
+  "engine": {
+   "label": "Security Leadership",
+   "titles": [
+    "CISO",
+    "IT Director",
+    "Head of Information Security",
+    "IT Security Manager",
+    "Security Operations Manager"
+   ],
+   "verdict": "INVEST"
+  },
+  "secondary": [
+   {
+    "label": "Economic Buyer",
+    "titles": [
+     "CEO",
+     "CFO",
+     "Head of Finance",
+     "Procurement Manager"
+    ],
+    "verdict": "INVEST"
+   },
+   {
+    "label": "Compliance / GRC Lead",
+    "titles": [
+     "GRC Lead",
+     "Compliance Manager",
+     "DPO"
+    ],
+    "verdict": "INVEST"
+   }
+  ],
+  "tighten": {
+   "label": "Lower-fit titles",
+   "titles": [
+    "junior individual contributors",
+    "unrelated functions"
+   ],
+   "verdict": "REFINE"
+  }
+ },
+ "abm": {
+  "list_name": "Open-pipeline deal-support list (proposed)",
+  "list_size": 26,
+  "source": "CRM pipeline synced into DemandSense, Jun 2026. Proposed matched audience; awaiting client approval."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_contract": "prospects.v1 — named people at pipeline accounts. CAPABILITY PREVIEW: contacts sourced via Clay buying-committee enrichment (Jun 11 2026), not WebID site visits. Visit tracking activates when WebID is connected.",
+ "note": "CAPABILITY PREVIEW: contacts via Clay enrichment. HeyReach connect buttons appear when integration enabled.",
+ "prospects": [
+  {
+   "name": "Jane Doe",
+   "title": "CISO",
+   "company": "DEMO Pipeline Co",
+   "visits": "—",
+   "last": "—",
+   "icp": "hot",
+   "linkedin": "https://www.linkedin.com/",
+   "slug": "jane-doe"
+  }
+ ]
+}

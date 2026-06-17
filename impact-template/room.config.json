@@ -1,0 +1,63 @@
+{
+ "client": {
+  "name": "DEMO Client",
+  "name_accent": "",
+  "accent": "#1B9BD1",
+  "prepared_by": "Built by Impactable",
+  "confidential_label": "Confidential — prepared for DEMO Client"
+ },
+ "access": {
+  "_hint": "demo password is 'preview'. Replace per client: echo -n 'NEWPASS' | shasum -a 256",
+  "password_sha256": "5975cf1bba432391c94667f5886225f69377c0aa8b9fa21fddfb21c89bcf9092",
+  "session_key": "imp_room_demo"
+ },
+ "data": { "mode": "files" },
+ "integrations": {
+  "clay": { "enabled": false },
+  "heyreach": { "enabled": false }
+ },
+ "featured": { "enabled": false },
+ "hero": {
+  "eyebrow": "DEMO Client · Impact Report",
+  "title": "One-line results thesis goes <em>here</em>.",
+  "body": "Two to four sentences: what the program reached, what it is touching, the pipeline it created, and the next lever. Lead with the result, not the plan."
+ },
+ "modules": {
+  "order": ["overview","accounts","prospects","pipeline","segments","next90","documents","sources"],
+  "labels": {
+   "overview": "Summary",
+   "accounts": "Results",
+   "prospects": "Intent",
+   "pipeline": "Pipeline",
+   "segments": "Insights",
+   "next90": "Next 90 Days",
+   "documents": "Strategy",
+   "sources": "Sources",
+   "linkedin": "LinkedIn",
+   "diagnostics": "Diagnostics"
+  },
+  "diagnostics": [],
+  "documents": [
+   { "eyebrow": "Foundation", "title": "Competitive White Space", "desc": "Saturated-vs-open positioning and the lane to own.", "href": "#", "accent": "#1B9BD1" },
+   { "eyebrow": "Foundation", "title": "Audience & Targeting", "desc": "Warm to named to cold ladder, personas, keyword architecture.", "href": "#", "accent": "#7BAA3E" },
+   { "eyebrow": "Foundation", "title": "Messaging & Offer", "desc": "Message pillars proven by live ad data, and the offer.", "href": "#", "accent": "#FFB627" },
+   { "eyebrow": "Foundation", "title": "Ecosystem & Growth", "desc": "Channel-by-funnel matrix, budget by stage, roadmap.", "href": "#", "accent": "#A78BFA" },
+   { "eyebrow": "Logic", "title": "Logic & Assumptions", "desc": "The reasoning chain and the assumptions ledger.", "href": "#", "accent": "#FF5A1F" }
+  ],
+  "hidden": ["linkedin"]
+ },
+ "ask": {
+  "enabled": false,
+  "panel_title": "Ask the Data",
+  "placeholder": "e.g. which accounts should sales follow up with?",
+  "chips": [
+   "Which accounts are engaging most?",
+   "Who is researching the site right now?",
+   "What should we change next cycle?"
+  ]
+ },
+ "meta": {
+  "updated_label": "Updated <date>",
+  "phase": "IMPACT"
+ }
+}

@@ -1,0 +1,6 @@
+# Internal / back-end only — never deployed to the client room.
+# Vercel excludes these from the static deploy; they live in git as hidden context.
+_context/
+.claude/
+impact-template/
+*.md

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Overview · Strategy Room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ACCESS GATE (client-side obfuscation only; gate.js reads the per-client password) -->
+<div class="ifgate" id="ifgate">
+  <div class="gbox">
+    <div class="gbrand">impact<span class="acc">able</span></div>
+    <div class="gey">Strategy Room · Confidential</div>
+    <input id="ifpw" type="password" placeholder="Access code" autocomplete="off" aria-label="Access code">
+    <button id="ifgo">Enter</button>
+    <div class="gerr" id="iferr">Incorrect code — try again</div>
+    <div class="gnote">Authorized access only</div>
+  </div>
+</div>
+
+<div class="glow"></div>
+
+<!-- ROOM NAV — brand lockup is "client × impactable" (blueprint §10). Per client:
+     swap .cwm text for <img class="clogo" src="/assets/<client>-logo.png" alt="<Client>"> -->
+<nav class="roomnav">
+  <div class="inner">
+    <a class="brand" href="/">
+      <span class="cwm" data-client>Client Name</span>
+      <span class="xsep">×</span>
+      <span class="wm">impact<span class="acc">able</span></span>
+    </a>
+    <div class="rl">
+      <a class="r active" href="/">01 Overview</a>
+      <a class="r" href="/business">02 Business</a>
+      <a class="r" href="/white-space">03 White Space</a>
+      <a class="r" href="/audience">04 Audience</a>
+      <a class="r" href="/messaging">05 Messaging</a>
+      <a class="r" href="/strategy">06 Strategy</a>
+      <a class="r" href="/plan">07 90-Day Plan</a>
+      <a class="r" href="/strategic-assets">08 Strategic Assets</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+
+  <header class="hdr">
+    <div class="ey"><span class="dot"></span>Strategy Room · <span data-client>Client Name</span> · [Engagement Type]</div>
+    <h1>The <em>Play</em></h1>
+    <!-- The combined "play in one line": frame outbound + paid + search as ONE connected
+         managed service inside the client's wider ecosystem (blueprint §10, §13). -->
+    <p class="lede">[One sentence: who we reach, the message that moves them, and the single connected
+      motion — outreach + paid + search — that turns attention into pipeline for <span data-client>Client Name</span>.]</p>
+    <p class="sub">[2–3 sentence plain-English setup of the opportunity and why this play wins — grounded in the
+      intake/ImpactRx and the competitive white space, no jargon, company named throughout.]</p>
+    <div class="meta">
+      <span>Prepared for <strong data-client>Client Name</strong></span>
+      <span>Status <strong>Strategy · pre-launch</strong></span>
+      <span>Source <strong>client-onboarding-strategy</strong></span>
+    </div>
+  </header>
+
+  <!-- THE PLAY — who · message · funnel · offer · track (client-onboarding-strategy skill) -->
+  <section>
+    <div class="sl">The play</div>
+    <h2 class="st">Who · Message · Funnel · Offer · Track</h2>
+    <p class="sd">The one-screen synthesis every downstream section expands. Filled from the
+      client-onboarding-strategy skill, reconciled against the live source of truth.</p>
+
+    <div class="callout fire">
+      <h4>The play, in one sentence</h4>
+      <p>[Become the obvious choice for <strong>[ICP]</strong> by reaching <strong>[the decision-maker]</strong>
+        the moment <strong>[the trigger]</strong> hits — pairing <strong>[primary channel]</strong> with a
+        <strong>[supporting channel]</strong> layer, anchored on <strong>[the client's proof / guarantee]</strong>.]</p>
+    </div>
+
+    <div class="seg" style="margin-top:22px">
+      <div class="segc">
+        <div class="top"><h3>Who</h3></div>
+        <div class="tag">the audience</div>
+        <div class="blk"><div class="k">Primary</div><div class="v">[Decision-maker persona + the warm tier they sit in]</div></div>
+        <div class="blk"><div class="k">Trigger</div><div class="v">[The real buying trigger, verified from intake]</div></div>
+        <div class="dtag">drives → <b>04 Audience</b></div>
+      </div>
+      <div class="segc">
+        <div class="top"><h3>Message</h3></div>
+        <div class="tag">the wedge</div>
+        <div class="blk"><div class="k">Core</div><div class="v">[The client's own UVP / guarantee, tested vs white space]</div></div>
+        <div class="blk"><div class="k">Proof</div><div class="v">[Documented proof asset — not a claim]</div></div>
+        <div class="dtag">drives → <b>05 Messaging</b></div>
+      </div>
+      <div class="segc">
+        <div class="top"><h3>Funnel &amp; Offer</h3></div>
+        <div class="tag">the motion</div>
+        <div class="blk"><div class="k">Motion</div><div class="v">[Warm-first → build → activate → compound]</div></div>
+        <div class="blk"><div class="k">Offer</div><div class="v">[The low-friction conversion offer / CTA]</div></div>
+        <div class="dtag">drives → <b>06 Strategy</b> · <b>07 90-Day Plan</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE FUNNEL — no fabricated numbers: real, sourced, or a labeled placeholder until verified -->
+  <section>
+    <div class="sl">The motion</div>
+    <h2 class="st">From reach to pipeline</h2>
+    <p class="sd">One connected funnel — outreach creates the relationship, paid softens the same audience ahead of
+      the message, the offer converts. Numbers are verified against the leads database before they appear here.</p>
+    <div class="funnel">
+      <div class="fbar" style="background:linear-gradient(90deg,var(--accent),var(--accent-soft));width:100%">
+        <div class="fl"><div class="fn">Targeted audience reached</div><div class="fnote">[ICP universe — verified in Sales Navigator / Clay]</div></div>
+        <div class="fv">—</div>
+      </div>
+      <div class="fbar" style="background:linear-gradient(90deg,var(--accent),var(--accent-soft));width:74%;opacity:.9">
+        <div class="fl"><div class="fn">Engaged → warm pool</div><div class="fnote">[Connected / replied / ad-engaged]</div></div>
+        <div class="fv">—</div>
+      </div>
+      <div class="fbar" style="background:linear-gradient(90deg,var(--accent),var(--accent-soft));width:52%;opacity:.8">
+        <div class="fl"><div class="fn">Conversations</div><div class="fnote">[Warm replies]</div></div>
+        <div class="fv">—</div>
+      </div>
+      <div class="fbar" style="background:linear-gradient(90deg,var(--accent),var(--accent-soft));width:34%;opacity:.7">
+        <div class="fl"><div class="fn">Opportunities</div><div class="fnote">[Qualified, to CRM]</div></div>
+        <div class="fv">—</div>
+      </div>
+    </div>
+    <p class="srcnote">No fabricated numbers (blueprint §10). Each value is filled from the live source of truth
+      (leads DB / CRM) at build; until verified it shows "—".</p>
+  </section>
+
+  <!-- GTM OVERVIEW — the whole motion, every channel AND player, one connected system (§13) -->
+  <section>
+    <div class="sl">Go-to-market overview</div>
+    <h2 class="st">One connected system we coordinate</h2>
+    <p class="sd">The room always carries a non-siloed view of <span data-client>Client Name</span>'s whole motion —
+      every channel and player, who we manage vs. collaborate with vs. hand off — never just our slice.</p>
+    <div class="seg">
+      <div class="segc">
+        <div class="top"><h3>Demand capture</h3></div>
+        <div class="tag">they already invest here</div>
+        <div class="blk"><div class="k">Players</div><div class="v">[e.g. existing SEO / Google vendor — collaborate, not take over]</div></div>
+        <div class="dtag">drives → <b>06 Strategy</b></div>
+      </div>
+      <div class="segc">
+        <div class="top"><h3>Demand generation</h3></div>
+        <div class="tag">the layer we manage</div>
+        <div class="blk"><div class="k">Channels</div><div class="v">[LinkedIn outreach + LinkedIn Ads — named by platform, with logos]</div></div>
+        <div class="dtag">drives → <b>06 Strategy</b> · <b>07 Plan</b></div>
+      </div>
+      <div class="segc">
+        <div class="top"><h3>Qualify &amp; convert</h3></div>
+        <div class="tag">the connective layer</div>
+        <div class="blk"><div class="k">Mechanic</div><div class="v">[LinkedIn Insight Tag tracks every visitor regardless of source; retarget only the ICP-fit to convert traffic the client already paid for]</div></div>
+        <div class="dtag">drives → <b>Strategic Assets · Logic</b></div>
+      </div>
+    </div>
+    <p class="srcnote">Updated whenever a new channel or player appears (§13 forcing function).</p>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="br">impact<span class="acc">able</span></div>
+    <div class="pw">Strategy Room · Confidential · Prepared for <span data-client>Client Name</span></div>
+    <span class="pn">Do not distribute</span>
+  </div>
+</footer>
+
+<script src="gate.js"></script>
+</body>
+</html>

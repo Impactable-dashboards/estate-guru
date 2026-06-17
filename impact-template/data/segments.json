@@ -1,0 +1,67 @@
+{
+ "_contract": "segments.v1 — audience mix computed through icp.json. Demographic dimensions: DemandSense Audience Tuning, Jan 1 - May 31, 2026. Industry/size: stacked rate-accounts exports. dimensions[] feeds the sortable Segment Explorer: each {key, rows:[{label,clicks,ctr,conv,verdict}]}; verdict in SCALE|REFINE|PAUSE|WATCH|BUILD.",
+ "dimensions": [
+  { "key": "Seniority", "rows": [
+    { "label": "C-Suite", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" },
+    { "label": "VP", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" },
+    { "label": "Director", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" }
+  ] },
+  { "key": "Function", "rows": [
+    { "label": "Security", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" },
+    { "label": "IT", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" }
+  ] },
+  { "key": "Company Size", "rows": [
+    { "label": "1k-5k", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" },
+    { "label": "5k+", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" }
+  ] },
+  { "key": "Industry", "rows": [
+    { "label": "Financial Services", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" }
+  ] },
+  { "key": "Geography", "rows": [
+    { "label": "US", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" },
+    { "label": "UK", "clicks": 0, "ctr": 0, "conv": 0, "verdict": "WATCH" }
+  ] }
+ ],
+ "lens_note": "Computed through icp.json.",
+ "buckets": [
+  {
+   "label": "Buyer",
+   "count": 10,
+   "color": "#1B9BD1"
+  },
+  {
+   "label": "Influencer",
+   "count": 4,
+   "color": "#FFB627"
+  }
+ ],
+ "by_industry": {
+  "labels": [
+   "Financial Services"
+  ],
+  "values": [
+   10
+  ],
+  "roles": [
+   "buyer"
+  ]
+ },
+ "by_size": {
+  "labels": [
+   "1001-5000"
+  ],
+  "values": [
+   10
+  ]
+ },
+ "by_geo": {
+  "labels": [
+   "Ireland",
+   "UK"
+  ],
+  "values": [
+   6,
+   4
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "_comment": "MASTER TEMPLATE — placeholder. Copy to room.config.json per client and fill. No client data ships in the template (see blueprint §17).",
+  "client": {
+    "name": "<Client Name>",
+    "fullName": "<Client Full Name>",
+    "logo": "/assets/<client>-logo.png",
+    "accent": "#000000",
+    "password": "<set-per-client>"
+  },
+  "engagement_type": "<paid_abm | outbound | hybrid>",
+  "positioning_anchor": "<client's own one-line identity + proof asset, verified from intake>",
+  "deploy": {
+    "vercel_project": "<client>-room",
+    "noindex": true,
+    "cleanUrls": true
+  },
+  "sources": {
+    "drive_folder": "<drive folder id>",
+    "clickup_folder": "<clickup folder id>",
+    "crm": "<client CRM>",
+    "leads_db_sheet": "<source-of-truth sheet id, if any>"
+  },
+  "ia": [
+    "01 Overview",
+    "02 Business",
+    "03 White Space",
+    "04 Audience",
+    "05 Messaging",
+    "06 Strategy",
+    "07 90-Day Plan",
+    "08 Strategic Assets"
+  ],
+  "service_lines": ["<e.g. Outreach>", "<e.g. LinkedIn Ads>", "<e.g. Google Ads>"],
+  "context": {
+    "catalog": "_context/CLIENT_CONTEXT.md",
+    "skills": ".claude/skills/",
+    "deploy_excluded": true
+  }
+}

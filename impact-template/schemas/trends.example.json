@@ -1,0 +1,8 @@
+{
+  "_contract": "trends.v1 — OPTIONAL. Time series from dated snapshots. Render only with REAL history; never fabricate. Each series: label + points[{d: 'YYYY-MM-DD' or 'Wk 1', v: number}]. The transform pipeline appends a point per snapshot run.",
+  "series": {
+    "ctr": { "label": "Engine CTR %", "points": [ {"d":"Wk 1","v":6.1}, {"d":"Wk 2","v":6.8} ] },
+    "penetration": { "label": "Audience Penetration %", "points": [ {"d":"Wk 1","v":9}, {"d":"Wk 2","v":14} ] },
+    "spend": { "label": "Weekly Spend $", "points": [ {"d":"Wk 1","v":820}, {"d":"Wk 2","v":1040} ] }
+  }
+}
